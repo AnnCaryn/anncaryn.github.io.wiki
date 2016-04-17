@@ -1,4 +1,5 @@
 
+run everyday
 
 Make a swift game to put into the app store
 
